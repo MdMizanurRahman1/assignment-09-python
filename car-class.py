@@ -5,10 +5,34 @@ class Car:
         self.current_speed = 0
         self.travelled_distance = 0
 
+    def accelerate(self, change_speed):
+        self.current_speed += change_speed
+
+        if self.current_speed > self.maximum_speed:
+            self.current_speed = self.maximum_speed
+
+        if self.current_speed < 0:
+            self.current_speed = 0
+
+
+
 car=Car("ABC-123",142 )
 
-print(car.registration_number)
-print(car.maximum_speed)
-print(car.current_speed)
-print(car.travelled_distance)
+car.accelerate(30)
+car.accelerate(70)
+car.accelerate(50)
+
+#For second questions
+#print("Current speed:", car.current_speed)
+
+car.accelerate(-200)
+
+#For second questions
+#print("Final speed:", car.current_speed)
+
+#For the first questions
+# print(car.registration_number)
+# print(car.maximum_speed)
+# print(car.current_speed)
+# print(car.travelled_distance)
 
