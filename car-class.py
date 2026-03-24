@@ -14,23 +14,34 @@ class Car:
         if self.current_speed < 0:
             self.current_speed = 0
 
-
+    def drive(self, hours):
+        self.travelled_distance += self.current_speed * hours
 
 car=Car("ABC-123",142 )
 
-car.accelerate(30)
-car.accelerate(70)
-car.accelerate(50)
 
-#For second questions
+#For third (3rd) questions
+car.accelerate(60)
+car.drive(1.5)
+
+print("Distance:", car.travelled_distance)
+
+
+
+
+#For second (2nd) questions
+# car.accelerate(30)
+# car.accelerate(70)
+# car.accelerate(50)
+
 #print("Current speed:", car.current_speed)
 
-car.accelerate(-200)
+# car.accelerate(-200)
 
-#For second questions
 #print("Final speed:", car.current_speed)
 
-#For the first questions
+
+#For the first (1st) questions
 # print(car.registration_number)
 # print(car.maximum_speed)
 # print(car.current_speed)
